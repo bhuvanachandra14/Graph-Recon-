@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+networkx
+pandas
+pydantic
+python-multipart

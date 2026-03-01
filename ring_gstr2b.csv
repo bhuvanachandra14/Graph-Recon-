@@ -1,0 +1,3 @@
+"GSTIN of Supplier","Trade/Legal Name","Invoice number","Invoice Date","Invoice Value","Place of supply","Supply Attracts Reverse Charge","Rate (%)","Taxable Value","Integrated Tax"
+"07DDDDD1234D1Z5","Company D","RING-1003","15-Dec-2023",118000,"07-Delhi","N",18,100000,18000
+"07CCCCC1234C1Z5","Company C","RING-1002","05-Dec-2023",118000,"07-Delhi","N",18,100000,18000

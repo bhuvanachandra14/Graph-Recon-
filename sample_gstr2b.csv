@@ -1,0 +1,5 @@
+GSTIN of Supplier,Trade/Legal Name,Invoice number,Invoice Date,Invoice Value,Rate(%),Taxable Value,Integrated Tax,Central Tax,State/UT Tax,ITC Availability
+07AAAAA1234A1Z5,Your Company (Supplier),INV-1001,01-Aug-2023,11800.00,18.0,10000.00,1800.00,0,0,Y
+07AAAAA1234A1Z5,Your Company (Supplier),INV-1002,05-Aug-2023,5900.00,18.0,5000.00,900.00,0,0,Y
+07EEEE1234E1Z5,Ghost Vendor,INV-9999,20-Aug-2023,59000.00,18.0,50000.00,9000.00,0,0,Y
+07AAAAA1234A1Z5,Your Company (Supplier),INV-1003,15-Aug-2023,2000.00,18.0,1694.92,305.08,0,0,Y

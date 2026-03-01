@@ -1,0 +1,4 @@
+GSTIN/UIN of Recipient,Receiver Name,Invoice Number,Invoice date,Invoice Value,Rate,Taxable Value,Integrated Tax,Central Tax,State/UT Tax
+07BBBBB1234B1Z5,Acme Corp Buyer,INV-1001,01-Aug-2023,11800.00,18,10000.00,1800.00,0,0
+07CCCCC1234C1Z5,Tech Supplies Ltd,INV-1002,05-Aug-2023,5900.00,18,5000.00,900.00,0,0
+07DDDDD1234D1Z5,Logistics Hub,INV-1003,15-Aug-2023,2360.00,18,2000.00,360.00,0,0
